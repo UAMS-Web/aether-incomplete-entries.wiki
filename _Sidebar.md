@@ -7,7 +7,9 @@
 
 **Guides**
 
-*   [Task guide](Task-guide)
+*   [Limiting the audit](Limiting-the-audit)
+*   [Scheduling the scan yourself](Scheduling-the-scan-yourself)
+*   [Adding a custom condition](Adding-a-custom-condition)
 
 **Troubleshooting**
 
@@ -15,7 +17,11 @@
 
 **Reference**
 
-*   [Reference](Reference)
+*   [Widget](Widget)
+*   [Scan command](Scan-command)
+*   [Configuration](Configuration)
+*   [Custom conditions](Custom-conditions)
+*   [Validation service](Validation-service)
 *   [README](https://github.com/UAMS-Web/aether-incomplete-entries#readme)
 
 **Project**
